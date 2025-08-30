@@ -1,0 +1,292 @@
+/* General Styles */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  scroll-behavior: smooth;
+}
+
+.text-center {
+  text-align: center;
+}
+.color-pp {
+  background: #f4f4f4;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  line-height: 1.6;
+}
+
+/* header */
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0px 10px;
+}
+
+.logo {
+  color: white;
+}
+
+/* Navigation */
+nav {
+  position: fixed;
+  top: 0;
+  width: 100%;
+  background: rgba(0, 0, 0, 0.7);
+  padding: 10px 0;
+  z-index: 1000;
+}
+
+nav ul {
+  list-style: none;
+  display: flex;
+  justify-content: center;
+}
+
+nav ul li {
+  margin: 0 20px;
+}
+
+nav ul li a {
+  color: white;
+  text-decoration: none;
+  font-size: 18px;
+}
+
+nav ul li a:hover {
+  color: #ff6347;
+}
+
+/* Hero Section */
+.hero {
+  height: 100vh;
+  background-image: url("./media/bg.png");
+  background-size: cover;
+  background-position: center;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  color: white;
+  text-align: center;
+  position: relative;
+}
+
+.hero::before {
+  content: "";
+  width: 100%;
+  height: 100%;
+  background-color: rgba(0, 0, 0, 0.445);
+  position: absolute;
+  left: 0px;
+  top: 0px;
+}
+
+.hero-text {
+  z-index: 99;
+}
+.hero-text h1 {
+  font-size: 48px;
+  margin-bottom: 20px;
+  z-index: 99;
+}
+
+.hero-text p {
+  font-size: 24px;
+  margin-bottom: 30px;
+}
+
+.btn {
+  background: #ff6347;
+  color: white;
+  padding: 10px 20px;
+  text-decoration: none;
+  border-radius: 5px;
+}
+
+.btn:hover {
+  background: #e5533d;
+}
+
+/* Cards Section */
+.cards-section {
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr;
+  justify-content: space-around;
+  flex-wrap: wrap;
+  background: #f4f4f4;
+}
+
+.card {
+  background: white;
+  margin: 20px;
+  text-align: center;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  border-radius: 5px;
+  overflow: hidden;
+  border: 1px solid #ddd;
+
+  img {
+    width: 100%;
+  }
+
+  p {
+    margin-bottom: 10px;
+  }
+}
+
+.card:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 15px 25px rgba(0, 0, 0, 0.2);
+}
+
+/* Contact Section */
+.contact-section {
+  padding: 60px 20px;
+  text-align: center;
+}
+
+.about {
+  margin: 30px;
+}
+
+/* form */
+/* Reservation Section */
+.reservation {
+  max-width: 900px;
+  margin: 80px auto;
+  text-align: center;
+}
+
+.reservation h2 {
+  font-size: 2rem;
+  margin-bottom: 30px;
+  font-weight: 600;
+}
+
+/* Form */
+.reservation-form {
+  text-align: center;
+}
+
+.reservation-form input {
+  width: 30%;
+  padding: 12px 15px;
+  font-size: 1rem;
+  border: 1px solid #ddd;
+  border-radius: 6px;
+  outline: none;
+  transition: all 0.3s ease;
+  margin: 10px;
+}
+
+.reservation-form input:focus {
+  border-color: #f4b400;
+  box-shadow: 0 0 6px rgba(244, 180, 0, 0.3);
+}
+
+/* Button */
+.btn {
+  background: #f4b400;
+  border: none;
+  padding: 14px 20px;
+  font-size: 1rem;
+  font-weight: 600;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  color: black;
+  margin-top: 10px;
+}
+
+.btn i {
+  margin-left: 8px;
+}
+
+.btn:hover {
+  background: #e0a800;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+}
+
+/* footer */
+footer p {
+  background-color: black;
+  color: white;
+  padding: 15px;
+  text-align: center;
+}
+
+/* hro effect */
+.hero-text h1, .hero-text p {
+  opacity: 0;
+  transform: translateY(60px);
+  animation: fadeDown 1s ease-out forwards;
+  animation-delay: 0.5s;
+}
+
+@keyframes fadeDown {
+  from {
+    opacity: 0;
+    transform: translateY(-60px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.viewmenu, .reservation-header {
+  opacity: 0;
+  transform: translateY(60px);
+  animation: fadeUp 1s ease-out forwards;
+  animation-delay: 1s;
+}
+
+@keyframes fadeUp {
+  from {
+    opacity: 0;
+    transform: translateY(60px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.reservation-header {
+  opacity: 0;
+  transform: translateY(60px);
+  animation: fadeUp 1s ease-out forwards;
+  animation-delay: .5s;
+}
+
+@keyframes fadeUp {
+  from {
+    opacity: 0;
+    transform: translateY(60px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.reservation-form {
+  opacity: 0;
+  transform: translateY(60px);
+  animation: fadeUp 1.5s ease-out forwards;
+  animation-delay: 1.5s;
+}
+
+@keyframes fadeUp {
+  from {
+    opacity: 0;
+    transform: translateY(60px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}

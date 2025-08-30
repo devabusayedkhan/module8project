@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Module 8 Project</title>
+    <!-- Font Awesome for icons -->
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <!-- Navigation -->
+    <nav class="header">
+      <div class="logo">
+        <h2>Delicious</h2>
+      </div>
+
+      <ul>
+        <li>
+          <a href="#about"> About</a>
+        </li>
+        <li>
+          <a href="#cards"> Menu</a>
+        </li>
+        <li>
+          <a href="#contact"> Contact</a>
+        </li>
+      </ul>
+    </nav>
+
+    <!-- Hero Section with Parallax -->
+    <section id="hero" class="hero">
+      <div class="hero-text">
+        <h1>Welcome to Delicious</h1>
+        <p>Experience the taste of perfection</p>
+        <div class="viewmenu">
+          <a href="#cards" class="btn"
+            >View menu <i class="fas fa-utensils"></i>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- about us -->
+    <div class="about" id="about">
+      <h1 class="text-center">About Us</h1>
+      <p class="text-center">
+        Delicious Restaurant offers a blend of traditional and modern flavors.
+        We use the freshest ingredients and craft each dish with love.
+      </p>
+    </div>
+    <!-- Cards Section -->
+    <h1 class="text-center color-pp">Our menu</h1>
+    <section id="cards" class="cards-section">
+      <div class="card">
+        <img src="./media/bg.png" alt="" />
+        <h3>Grilled Steak <i class="fas fa-drumstick-bite"></i></h3>
+        <p>$25</p>
+      </div>
+      <div class="card">
+        <img src="./media/bg.png" alt="" />
+        <h3>Pasta Delight <i class="fas fa-pizza-slice"></i></h3>
+        <p>$18</p>
+      </div>
+      <div class="card">
+        <img src="./media/bg.png" alt="" />
+        <h3>Fresh Salad <i class="fas fa-leaf"></i></h3>
+        <p>$12</p>
+      </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="reservation">
+      <h2 class="reservation-header">Reserve a Table</h2>
+      <form class="reservation-form">
+        <input type="text" placeholder="Name" required />
+        <input type="email" placeholder="Email" required />
+        <input type="tel" placeholder="Phone" required />
+        <input type="date" required />
+        <input type="time" required />
+        <br />
+        <button type="submit" class="btn">
+          Book Now <i class="fa-solid fa-calendar-check"></i>
+        </button>
+      </form>
+    </section>
+
+    <footer>
+      <p>© 2025 Delicious Restaurand. All right reserved</p>
+    </footer>
+  </body>
+</html>
